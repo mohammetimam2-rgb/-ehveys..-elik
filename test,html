@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Şehveys Çelik – شغل الحديد</title>
+  <!-- خط عربي جميل -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <!-- أيقونات -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous"/>
+  <style>
+    :root{
+      --brand:#0ea5e9; /* سماوي */
+      --brand-dark:#0369a1;
+      --text:#0f172a;
+      --muted:#475569;
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --accent:#22c55e; /* أخضر */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Cairo", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background: linear-gradient(180deg, #e6f4ff 0%, #eef9ff 25%, #ffffff 60%);
+    }
+    .container{max-width:1150px;margin:0 auto;padding:16px}
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0
+    }
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(20px,3vw,28px);}
+    .brand .logo{
+      width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+      background: conic-gradient(from 210deg, var(--brand), var(--accent));
+      color:#fff;box-shadow:0 6px 20px rgba(14,165,233,.35);
+    }
+    .badge{font-size:12px;padding:4px 10px;border-radius:999px;background:#e2f3ff;color:#035e8d}
+
+    .hero{position:relative;overflow:hidden;border-radius:24px;background:linear-gradient(135deg,#e0f2fe, #f0fff4);
+      box-shadow:0 16px 40px rgba(2,132,199,.18);}
+    .hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;padding:28px}
+    @media (max-width:900px){.hero-inner{grid-template-columns:1fr}}
+    .hero h1{margin:8px 0 6px;font-size:clamp(22px,4.4vw,36px)}
+    .subtitle{color:var(--muted);font-size:clamp(14px,2.4vw,18px)}
+    .hero-media{
+      min-height:220px;border-radius:18px;position:relative;overflow:hidden;
+      background: url('https://i.ibb.co/7NWY0Cxj/IMG-20240907-WA0003.jpg') center/cover no-repeat;
+    }
+    .hero-media::after{
+      content:"";position:absolute;inset:0;background:linear-gradient(to top, rgba(2,6,23,.38), rgba(2,6,23,0));
+    }
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .chip{padding:8px 12px;border-radius:999px;background:#fff;border:1px solid #e2e8f0;font-size:14px}
+    .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;border:1px solid transparent;text-decoration:none;font-weight:700}
+    .btn.primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(14,165,233,.35)}
+    .btn.primary:hover{background:var(--brand-dark)}
+    .btn.ghost{background:#fff;color:var(--brand);border-color:#bae6fd}
+    .grid{display:grid;gap:16px}
+    .cards{grid-template-columns:repeat(4,1fr)}
+    @media (max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.cards{grid-template-columns:1fr}}
+    .card{background:var(--card);border:1px solid #e2e8f0;border-radius:18px;padding:16px;box-shadow:0 6px 18px rgba(2,6,23,.06)}
+    .card h3{margin:8px 0 6px;font-size:18px}
+    .muted{color:var(--muted);font-size:14px}
+    .section{margin-top:26px}
+    .section h2{font-size:22px;margin-bottom:10px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media (max-width:780px){.gallery{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:520px){.gallery{grid-template-columns:1fr}}
+    .gallery img{width:100%;height:220px;object-fit:cover;border-radius:14px;border:1px solid #e2e8f0}
+    .footer{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:22px;padding:16px;border-radius:18px;background:#f1f5f9;border:1px solid #e2e8f0}
+    .flags{display:flex;gap:8px;align-items:center}
+    .flag{font-size:22px}
+    .hint{display:inline-block;background:#fff5c2;border:1px dashed #f59e0b;color:#92400e;border-radius:8px;padding:6px 10px;font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- شريط علوي -->
+    <nav class="nav">
+      <div class="brand">
+        <div class="logo"><i class="fa-solid fa-tower-observation"></i></div>
+        Şehveys Çelik – شغل الحديد
+      </div>
+      <span class="badge">موثوق · جودة عالية</span>
+    </nav>
+
+    <!-- هيرو -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <h1>تنفيذ وتصميم جميع أعمال الحديد باحترافية</h1>
+          <p class="subtitle">أبواب · نوافذ · درابزين (شرفات وسلالم) · هياكل معدنية · ديكورات معدنية خاصة</p>
+          <div class="chips">
+            <span class="chip"><i class="fa-solid fa-screwdriver-wrench"></i> جودة تصنيع</span>
+            <span class="chip"><i class="fa-regular fa-clock"></i> التزام بالمواعيد</span>
+            <span class="chip"><i class="fa-solid fa-tags"></i> أسعار منافسة</span>
+            <span class="chip"><i class="fa-solid fa-truck"></i> خدمة داخل تركيا وسوريا</span>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="tel:+905340739629"><i class="fa-solid fa-phone"></i> اتصال مباشر</a>
+            <a class="btn ghost" target="_blank" href="https://wa.me/905340739629"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+            <a class="btn ghost" target="_blank" href="https://www.instagram.com/demirci.usta33"><i class="fa-brands fa-instagram"></i> انستقرام</a>
+            <a class="btn ghost" target="_blank" href="#"><i class="fa-brands fa-facebook"></i> فيسبوك</a>
+          </div>
+        </div>
+        <div class="hero-media"></div>
+      </div>
+    </section>
+
+    <!-- خدماتنا -->
+    <section class="section">
+      <h2>الخدمات</h2>
+      <div class="grid cards">
+        <div class="card">
+          <i class="fa-solid fa-door-open"></i>
+          <h3>أبواب حديدية</h3>
+          <p class="muted">تصميم وتنفيذ أبواب بجودة عالية وأمان ممتاز.</p>
+        </div>
+        <div class="card">
+          <i class="fa-regular fa-square"></i>
+          <h3>نوافذ</h3>
+          <p class="muted">نوافذ معدنية قوية بإطلالات أنيقة ومحكمة.</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-stairs"></i>
+          <h3>درابزين</h3>
+          <p class="muted">شرفات وسلالم بلمسة جمالية ومعايير أمان.</p>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-industry"></i>
+          <h3>هياكل معدنية</h3>
+          <p class="muted">مشاريع صغيرة وكبيرة بهياكل متينة حسب الطلب.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- معرض صور -->
+    <section class="section">
+      <h2>نماذج من أعمالنا</h2>
+      <div class="gallery">
+        <img src="https://i.ibb.co/7NWY0Cxj/IMG-20240907-WA0003.jpg" alt="عمل حديد 1" />
+        <img src="https://i.ibb.co/RG9yGnKY/IMG-20240907-WA0004.jpg" alt="عمل حديد 2" />
+        <img src="https://i.ibb.co/svq4bcMq/IMG-20240907-WA0005.jpg" alt="عمل حديد 3" />
+        <img src="https://i.ibb.co/MyfFmKqY/IMG-20240907-WA0006.jpg" alt="عمل حديد 4" />
+      </div>
+    </section>
+
+    <!-- معلومات التواصل -->
+    <section class="section footer">
+      <div>
+        <strong>طرق التواصل</strong>
+        <div class="muted">📞 +90 534 073 96 29 · 💬 واتساب نفسه</div>
+        <div class="muted">انستقرام: <a href="https://www.instagram.com/demirci.usta33" target="_blank">@demirci.usta33</a> · فيسبوك: <a href="#" target="_blank">ضع رابط صفحتك</a></div>
+      </div>
+      <div class="flags">
+        <span class="flag">🇹🇷</span> تركيا
+        <span class="flag">🇸🇾</span> سوريا
+      </div>
+    </section>
+  </div>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
